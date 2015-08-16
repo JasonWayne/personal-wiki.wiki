@@ -2,7 +2,7 @@
 主页模仿[GitHub Help](https://help.github.com)页面的形式
 
 Machine Learning
-[test file 1](test1.md)
+[test file 1](test1)
 
 
 $$ y = x $$
