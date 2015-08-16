@@ -35,7 +35,7 @@ Machine Learning Materials
 
 Math
 ---
-[牛顿法](newtom)
+[牛顿法](newton)
 
 Programming
 ---
