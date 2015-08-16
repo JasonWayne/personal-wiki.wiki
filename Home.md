@@ -36,9 +36,40 @@ Math
 ---
 - [牛顿法](newton)
 
-Programming
+Platform
+---
+- [Hadoop]()
+- [MapReduce](mapreduce)
+- [Hive]()
+- [HBase]()
+
+Web
 ---
 
-Tools and Tricks
+Python
+---
+
+Java
+---
+
+Other Programming Languages
+---
+- [awk]()
+
+Programming Tools
+---
+[Git](git)
+[Vim](vim)
+
+Programming Materials
+---
+[Programming Websites](programming_websites)
+- [Programming Blogs](programming_blogs)
+
+
+
+
+Tools, Tricks, Websites
 ---
 - [通用工具](general_tools)
+- [网站](general_websites): 参考<https://github.com/conanxin/conanxin.github.com/wiki/2014年-工具篇>

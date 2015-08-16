@@ -1,0 +1,3 @@
+- [Code School](http://codeschool.com/): 学习try git时接触到的
+- [Code Academy](https://www.codecademy.com): 也是一些脚本语言的在线学习
+- [实验楼](https://www.shiyanlou.com): 上面关于Linux的教程还不错
