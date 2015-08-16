@@ -15,3 +15,6 @@ rather rarely. So the Mappers will read their input data. They'll produce interm
 [Udacity Lession 2](https://www.udacity.com/course/viewer#!/c-ud617/l-308873795/m-309271588)
 
 ![Udacity question](images/mapreduce_udacity_question.png)
+
+## 存疑
+- Hadoop的Shuffle到底是在做什么？
