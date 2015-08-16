@@ -8,9 +8,9 @@ Natural Language Processing
 [TF-IDF](tfidf)
 
 
-### Machine Learning Tools
+Machine Learning Tools
 ---
-[Weka源代码阅读]()
+[Weka源代码阅读](http://jasonwayne.gitbooks.io/weka-source-code-reading/content/ "Test Title")
 
 
 Machine Learning Evaluation
@@ -40,3 +40,7 @@ Math
 
 Programming
 ---
+
+Tools and Tricks
+---
+[通用工具](general_tools)
