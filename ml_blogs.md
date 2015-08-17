@@ -1,1 +1,2 @@
-http://blog.pluskid.org/?p=287
+- http://blog.pluskid.org/?p=287, pluskid, 在学谱聚类时发现的一个博客
+- http://tech.meituan.com, 美团技术团队维护的博客

@@ -58,8 +58,8 @@ Other Programming Languages
 
 Programming Tools
 ---
-[Git](git)
-[Vim](vim)
+- [Git](git)
+- [Vim](vim)
 
 Programming Materials
 ---
@@ -69,11 +69,13 @@ Programming Materials
 Software Engineering
 ---
 - [Design Pattern](design_pattern)
+- [Java Code Style](java_code_style)
 
 
 
 
 Tools, Tricks, Websites
 ---
+- [Markdown](markdown)
 - [通用工具](general_tools)
 - [网站](general_websites): 参考<https://github.com/conanxin/conanxin.github.com/wiki/2014年-工具篇>
