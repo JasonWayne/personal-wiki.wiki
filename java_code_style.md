@@ -12,7 +12,7 @@ A comma (,) stays attached to the token that precedes it.
 
 另外，[StackExchange](http://programmers.stackexchange.com/questions/93670/line-break-before-after-operator)上ceilfors的回答也很明确。
 
-```Java
+```java
 if (ch >= 'a' && ch <= 'z')
 
 ```
