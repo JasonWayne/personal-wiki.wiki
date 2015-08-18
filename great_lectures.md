@@ -1,8 +1,8 @@
 这里记录自己看过的一些演讲。
 
 ### 李稻葵在《开讲啦》的演讲
-开讲啦，2015年8月14日期。自己在8月18号看的。
-<http://mp.weixin.qq.com/s?__biz=MzA5NzQ2MjMxMQ==&mid=210459029&idx=1&sn=80aa0351133716108388c26342f4591b&scene=2&from=timeline&isappinstalled=0#rd>
+
+开讲啦，2015年8月14日期。自己在8月18号看的。[链接](http://mp.weixin.qq.com/s?__biz=MzA5NzQ2MjMxMQ==&mid=210459029&idx=1&sn=80aa0351133716108388c26342f4591b&scene=2&from=timeline&isappinstalled=0#rd)
 #### 观感
 感觉是一个非常好的老师，非常完整的人，慷慨地在向你传授他的经验。有自己非常明确的想法，我很认同他的观点，而且他能把这些观点表达地非常清楚。
 #### 观点
