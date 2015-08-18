@@ -51,10 +51,12 @@ Python
 
 Java
 ---
+- [JUnit](junit)
 
 Other Programming Languages
 ---
 - [awk]()
+- [Shell](shell)
 
 Programming Tools
 ---
@@ -71,11 +73,9 @@ Software Engineering
 - [Design Pattern](design_pattern)
 - [Java Code Style](java_code_style)
 
-
-
-
-Tools, Tricks, Websites
+General
 ---
 - [Markdown](markdown)
 - [通用工具](general_tools)
 - [网站](general_websites): 参考<https://github.com/conanxin/conanxin.github.com/wiki/2014年-工具篇>
+- [好的演讲](great_lectures)
