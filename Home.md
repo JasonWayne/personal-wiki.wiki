@@ -31,6 +31,8 @@ Machine Learning Materials
 
 - [会议和期刊](ml_top_conference_and_journals)
 
+- [课程](ml_courses)
+
 
 Math
 ---

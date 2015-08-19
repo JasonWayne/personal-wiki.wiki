@@ -4,3 +4,52 @@
 ```shell
 $javac MyFirstJavaProgram.java 2>&1
 ```
+
+[StackOverflow](http://stackoverflow.com/questions/818255/in-the-shell-what-does-21-mean)上给出了答案：
+
+>
+File descriptor 1 is the standard output (stdout).
+File descriptor 2 is the standard error (stderr).
+Here is one way to remember this construct (although it is not entirely accurate): at first, 2>1 may look like a good way to redirect stderr to stdout. However, it will actually be interpreted as "redirect stderr to a file named 1". & indicates that what follows is a file descriptor and not a filename. So the construct becomes: 2>&1.
+
+
+### 如何处理输入的参数
+<http://www.shelldorado.com/goodcoding/cmdargs.html#flagnames>
+<http://stackoverflow.com/questions/192249/how-do-i-parse-command-line-arguments-in-bash>
+
+结合上面两个连接上的代码，我自己写的：
+
+```shell
+#!/bin/sh
+
+usage_str="usage: $0 -d 2015-08-01 [-h 02]"
+
+if [ $# -lt 1 ]; then
+	echo $usage_str
+	exit 1
+fi
+
+while [ "$1" != "" ]; do
+	case $1 in
+		-d | --date )
+			shift
+			date=$1
+			;;
+		-h )
+			shift
+			hour=$1
+			;;
+		* )
+			echo >&2 \
+			$usage_str
+			exit 1
+	esac
+	shift
+done
+
+if [ $date == "" ]; then
+  echo $usage_str
+  exit 1
+fi
+
+```
