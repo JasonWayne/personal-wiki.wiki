@@ -20,6 +20,7 @@ Machine Learning Evaluation
 Machine Learning Algorithms
 ---
 - [DBSCAN](dbscan)
+- [DBSCAN lecture](dbscan_lecture)
 
 - [谱聚类](spectral_cluster)
 - [EM](em)
