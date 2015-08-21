@@ -14,7 +14,7 @@ $$ J(A, B) = \frac{|A\bigcap B|}{|A\bigcup B|} $$
 
 - 余弦相似度(cosine similarity)
 
-$$ cos(\theta) = \frac{a^T*b}{|a|*|b|} $$
+$$ cos(\theta) = \frac{a^T*b}{|a|\*|b|} $$
 
 
 ### Kmeans
