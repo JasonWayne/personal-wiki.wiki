@@ -50,6 +50,7 @@ Web
 
 Python
 ---
+- [Python Class](python_class)
 
 Java
 ---
