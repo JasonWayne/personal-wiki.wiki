@@ -5,6 +5,7 @@ Natural Language Processing
 ---
 - [文本自动摘要](auto_summarization)
 - [TF-IDF](tfidf)
+- [Text Similarity]()
 
 
 Machine Learning Tools
@@ -24,6 +25,10 @@ Machine Learning Algorithms
 
 - [谱聚类](spectral_cluster)
 - [EM](em)
+
+- [GBDT](gbdt)
+- [协同过滤](collaborative_filtering)
+- [关联规则挖掘](association_rule)
 
 
 Machine Learning Materials
@@ -83,3 +88,4 @@ General
 - [通用工具](general_tools)
 - [网站](general_websites): 参考<https://github.com/conanxin/conanxin.github.com/wiki/2014年-工具篇>
 - [好的演讲](great_lectures)
+- [Speed Reading](speed_reading)
