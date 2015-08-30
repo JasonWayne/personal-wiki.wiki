@@ -43,6 +43,7 @@ Machine Learning Materials
 Math
 ---
 - [牛顿法](newton)
+- [Linear Algebra](linear_algebra)
 
 Platform
 ---
