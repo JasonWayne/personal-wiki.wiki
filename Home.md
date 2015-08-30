@@ -67,6 +67,7 @@ Other Programming Languages
 ---
 - [awk]()
 - [Shell](shell)
+- [Matlab / Octave](octave)
 
 Programming Tools
 ---
