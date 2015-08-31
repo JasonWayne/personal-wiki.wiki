@@ -58,6 +58,7 @@ Web
 Python
 ---
 - [Python Class](python_class)
+- [Python易产生bug的地方总结](python_bugs)
 
 Java
 ---
