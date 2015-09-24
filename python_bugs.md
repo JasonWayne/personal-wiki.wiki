@@ -28,7 +28,7 @@ print original_list
 original_list = [x for x in original_list if x > 3]
 print original_list
 print a
-# 总结：这里的originallist只是指向了一个新的list对象，并没有改变原来的list产生改变
+# 总结：这里的originallist只是指向了一个新的list对象，并没有改变原来的list
 
 a[:] = [x for x in a if x > 3]
 print a

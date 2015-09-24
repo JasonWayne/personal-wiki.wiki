@@ -6,11 +6,16 @@ Natural Language Processing
 - [文本自动摘要](auto_summarization)
 - [TF-IDF](tfidf)
 - [Text Similarity]()
+- [LDA](lda)
 
+Data Mining
+---
+- [LSH, MinHash, SimHash](lsh)
 
 Machine Learning Tools
 ---
 - [Weka源代码阅读](http://jasonwayne.gitbooks.io/weka-source-code-reading/content/)
+- [Scikit-learn](scikit_learn)
 
 
 Machine Learning Evaluation
@@ -20,15 +25,35 @@ Machine Learning Evaluation
 
 Machine Learning Algorithms
 ---
+- [Cluster Survey](cluster)
 - [DBSCAN](dbscan)
 - [DBSCAN lecture](dbscan_lecture)
+- [Science上发表的聚类算法](cluster_science)
 
 - [谱聚类](spectral_cluster)
 - [EM](em)
 
+- [Random Forest](random_forest)
 - [GBDT](gbdt)
+
 - [协同过滤](collaborative_filtering)
 - [关联规则挖掘](association_rule)
+
+- [推荐系统](recommender_system)
+
+
+- [概率图模型](pgm)
+
+Machine Learning Topics
+---
+- [Feature Selection](feature_selection)
+- [Dimension Reduction](dimension_reduction)
+
+Deep Learning and Neural Network
+---
+- [Neural Network](neural_network)
+- [Deep learning resources](deep_learning_resource)
+- [LSTM](lstm)
 
 
 Machine Learning Materials
@@ -38,12 +63,14 @@ Machine Learning Materials
 - [会议和期刊](ml_top_conference_and_journals)
 
 - [课程](ml_courses)
+- [Websites](ml_websites)
 
 
 Math
 ---
 - [牛顿法](newton)
 - [Linear Algebra](linear_algebra)
+- [Frequetists Vs. Beyesian](fequentists_vs_beyesian)
 
 Platform
 ---
@@ -51,24 +78,38 @@ Platform
 - [MapReduce](mapreduce)
 - [Hive]()
 - [HBase]()
+- [Mongodb](mongodb)
+
+Data Structure and Algorithms
+---
+- [OJ做题总结](oj_summary)
+- [Trees](tree)
+- [Trie Tree](trie)
 
 Web
 ---
+- [Spider](spider)
 
 Python
 ---
 - [Python Class](python_class)
 - [Python易产生bug的地方总结](python_bugs)
+- [Python for Data Science](python_data_science)
+- [Python visulization](python_visualization)
+- [Python snippets](python_snippets)
 
 Java
 ---
 - [JUnit](junit)
+- [NIO](nio)
+- [Java snippets](java_snippets)
 
 Other Programming Languages
 ---
 - [awk]()
 - [Shell](shell)
 - [Matlab / Octave](octave)
+- [正则表达式](regular_expression)
 
 Programming Tools
 ---
@@ -84,6 +125,10 @@ Software Engineering
 ---
 - [Design Pattern](design_pattern)
 - [Java Code Style](java_code_style)
+
+Course Notes
+---
+- [Data Wrangling with MangoDB](data_wrangling_with_mongodb)
 
 General
 ---

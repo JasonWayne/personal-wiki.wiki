@@ -5,3 +5,5 @@
 <https://class.coursera.org/mmds-001/lecture>
 
 <http://www.cs.virginia.edu/~hw5x/Course/Text-Mining-2015-Spring/_site/lectures/>
+
+<http://cs109.github.io/2015/>
