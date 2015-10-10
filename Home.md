@@ -137,3 +137,9 @@ General
 - [网站](general_websites): 参考<https://github.com/conanxin/conanxin.github.com/wiki/2014年-工具篇>
 - [好的演讲](great_lectures)
 - [Speed Reading](speed_reading)
+- [The plan](plan)
+
+Weekly
+---
+整理每周涉及的知识点及内容，写在这里
+- [20151005-20151011](weekly/20151005-20151011)
