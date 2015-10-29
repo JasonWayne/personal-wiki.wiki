@@ -3,7 +3,7 @@
 
 IPython Notebooks
 ---
-- [test](ipython-notebook/test.ipynb)
+- [test](ipython-notebook/test)
 
 Natural Language Processing
 ---
