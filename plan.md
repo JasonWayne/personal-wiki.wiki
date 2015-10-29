@@ -7,6 +7,8 @@
 - 整理实习的收获
 - 对于Hadoop，Python，Java非常非常熟悉
 - PRML至少看了一半以上
+- Ng的Deep Learning的教程
+- 机器学习实战
 
 ## 2015年3－5月，实习校园招聘
 - 刷完第二遍Leetcode

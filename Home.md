@@ -1,12 +1,17 @@
 我的个人维基主页，算是个简单的知识管理系统。
 主页模仿[GitHub Help](https://help.github.com)页面的形式
 
+IPython Notebooks
+---
+- [test](ipython-notebook/test.ipynb)
+
 Natural Language Processing
 ---
 - [文本自动摘要](auto_summarization)
 - [TF-IDF](tfidf)
 - [Text Similarity]()
 - [LDA](lda)
+- [Word2Vec](word2vec)
 
 Data Mining
 ---
@@ -64,6 +69,7 @@ Machine Learning Materials
 
 - [课程](ml_courses)
 - [Websites](ml_websites)
+- [Reading Materials](ml_reading)
 
 
 Math
@@ -74,7 +80,7 @@ Math
 
 Platform
 ---
-- [Hadoop]()
+- [Hadoop](hadoop)
 - [MapReduce](mapreduce)
 - [Hive]()
 - [HBase]()
@@ -85,6 +91,7 @@ Data Structure and Algorithms
 - [OJ做题总结](oj_summary)
 - [Trees](tree)
 - [Trie Tree](trie)
+- [Bitmap](bitmap)
 
 Web
 ---
@@ -97,12 +104,18 @@ Python
 - [Python for Data Science](python_data_science)
 - [Python visulization](python_visualization)
 - [Python snippets](python_snippets)
+- [Python Reading Materials](python_reading)
 
 Java
 ---
 - [JUnit](junit)
 - [NIO](nio)
 - [Java snippets](java_snippets)
+
+R
+---
+- [R语言待读文章](r_to_read)
+
 
 Other Programming Languages
 ---
@@ -115,6 +128,7 @@ Programming Tools
 ---
 - [Git](git)
 - [Vim](vim)
+- [Intellij IDEA](intellij)
 
 Programming Materials
 ---
@@ -137,6 +151,7 @@ General
 - [网站](general_websites): 参考<https://github.com/conanxin/conanxin.github.com/wiki/2014年-工具篇>
 - [好的演讲](great_lectures)
 - [Speed Reading](speed_reading)
+- [个人知识管理规范](knowledge_management)
 - [The plan](plan)
 
 Weekly

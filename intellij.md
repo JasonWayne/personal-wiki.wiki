@@ -1,0 +1,22 @@
+Intellij的快捷键和技巧
+
+### 来自文章[Top 20 Navigation Features in IntelliJ IDEA](https://medium.com/@andrey_cheptsov/top-20-navigation-features-in-intellij-idea-ed8c17075880)
+这篇文章写的非常好，有空可以多回顾
+
+`Cmd + E` 最新使用的文件
+`Cmd + Shift + E` Recently Edited Files
+`Cmd + F12` 当前打开的类的结构，非常有用！用来看这个类有哪些方法
+`Cmd + 上` Jump to Navigation Bar, 文章中写的可能是旧版的，正确的是这里写的
+`Cmd + O` Go to Class
+`Cmd + Shift + O` Go to file
+`Cmd + Option + O` Go to symbol，非常牛逼，可以找到方法和变量
+`Option + F1` 将当前文件在某个窗口中高亮选中，也非常有用！甚至可以直接Reveal in Finder
+`F3` Toggle Bookmark
+
+下面又是一组
+`Cmd + 1` Project Window
+`Cmd + 2` Favorites
+`Cmd + 9` Local Changes
+`Option + 12` Terminal Window
+
+`Cmd + Alt + F7 or Cmd + F7` Show Usages

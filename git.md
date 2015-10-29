@@ -5,3 +5,7 @@
 1. [Git Documentation](http://git-scm.com/docs)
 2. [Pro Git book](http://git-scm.com/book/en/v2)
 3. [Github Help](https://help.github.com/)
+
+### 自己在服务器上搭建Git
+参考<http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000/00137583770360579bc4b458f044ce7afed3df579123eca000>和<http://www.it165.net/os/html/201402/7303.html>
+主要流程参考前一篇，后一篇主要参考了如何生成`id_rsa.pub`文件。如果不添加该文件，每次操作都需要输入密码，非常麻烦，这里与配置Hadoop非常相似。
