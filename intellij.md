@@ -1,4 +1,4 @@
-Intellij的快捷键和技巧
+# Intellij的快捷键和技巧
 
 ### 来自文章[Top 20 Navigation Features in IntelliJ IDEA](https://medium.com/@andrey_cheptsov/top-20-navigation-features-in-intellij-idea-ed8c17075880)
 这篇文章写的非常好，有空可以多回顾
@@ -9,7 +9,7 @@ Intellij的快捷键和技巧
 `Cmd + 上` Jump to Navigation Bar, 文章中写的可能是旧版的，正确的是这里写的
 `Cmd + O` Go to Class
 `Cmd + Shift + O` Go to file
-`Cmd + Option + O` Go to symbol，非常牛逼，可以找到方法和变量
+
 `Option + F1` 将当前文件在某个窗口中高亮选中，也非常有用！甚至可以直接Reveal in Finder
 `F3` Toggle Bookmark
 
@@ -20,3 +20,11 @@ Intellij的快捷键和技巧
 `Option + 12` Terminal Window
 
 `Cmd + Alt + F7 or Cmd + F7` Show Usages
+
+搜索类
+`Cmd + Shift + F`搜索任何
+`Cmd + Option + O` Go to symbol，非常牛逼，可以找到方法和变量
+`双击Shift`搜索类名，文件名，变量名
+
+### 自己积累的常用快捷键
+`Cmd + B`相当于`Cmd + 鼠标点击`

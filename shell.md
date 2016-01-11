@@ -1,4 +1,11 @@
-### 2>&1
+## Shell Self Reference manual
+
+### Great Tutorial
+
+### Base example
+
+### Advanced example
+#### 2>&1
 在[这里](http://www.tutorialspoint.com/junit/junit_environment_setup.htm)突然看到这样一行奇怪的语句：
 
 ```shell
@@ -13,7 +20,7 @@ File descriptor 2 is the standard error (stderr).
 Here is one way to remember this construct (although it is not entirely accurate): at first, 2>1 may look like a good way to redirect stderr to stdout. However, it will actually be interpreted as "redirect stderr to a file named 1". & indicates that what follows is a file descriptor and not a filename. So the construct becomes: 2>&1.
 
 
-### 如何处理输入的参数
+#### 如何处理输入的参数
 <http://www.shelldorado.com/goodcoding/cmdargs.html#flagnames>
 <http://stackoverflow.com/questions/192249/how-do-i-parse-command-line-arguments-in-bash>
 
@@ -53,3 +60,15 @@ if [ $date == "" ]; then
 fi
 
 ```
+
+### Tricks
+
+### Online Reference
+
+### Leftovers
+
+### Questions
+
+### TO-DOs
+
+### References

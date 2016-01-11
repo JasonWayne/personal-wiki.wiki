@@ -7,7 +7,7 @@
 4. 简单，大家都会
 
 ### 原始论文
-[A Density-Based Algorithm for Discovering Clusters](https://www.aaai.org/Papers/KDD/1996/KDD96-037.pdf)
+  [A Density-Based Algorithm for Discovering Clusters](https://www.aaai.org/Papers/KDD/1996/KDD96-037.pdf)
 ### 算法原理
 ### 伪码实现
 ### Python实现

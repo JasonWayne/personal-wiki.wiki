@@ -1,6 +1,25 @@
 我的个人维基主页，算是个简单的知识管理系统。
 主页模仿[GitHub Help](https://help.github.com)页面的形式
 
+Algorithms
+---
+- [algorithm_stub](algo_stub)
+- [PCA](pca)
+
+Data Structure
+---
+- [Heap](heap)
+
+Applications
+---
+- [application_stub](app_stub)
+
+Tools - self reference manual
+---
+- [tools_stub](tool_stub)
+- [mysql](mysql)
+- [Shell](shell)
+
 IPython Notebooks
 ---
 - [test](ipython-notebook/test)
@@ -48,6 +67,7 @@ Machine Learning Algorithms
 
 
 - [概率图模型](pgm)
+- [SVM](svm)
 
 Machine Learning Topics
 ---
@@ -77,6 +97,7 @@ Math
 - [牛顿法](newton)
 - [Linear Algebra](linear_algebra)
 - [Frequetists Vs. Beyesian](fequentists_vs_beyesian)
+- [Poisson Process](poisson_process)
 
 Platform
 ---
@@ -108,6 +129,7 @@ Python
 
 Java
 ---
+- [Java](java)
 - [JUnit](junit)
 - [NIO](nio)
 - [Java snippets](java_snippets)
@@ -120,7 +142,6 @@ R
 Other Programming Languages
 ---
 - [awk]()
-- [Shell](shell)
 - [Matlab / Octave](octave)
 - [正则表达式](regular_expression)
 
@@ -143,6 +164,8 @@ Software Engineering
 Course Notes
 ---
 - [Data Wrangling with MangoDB](data_wrangling_with_mongodb)
+- [Udacity - Intro to Machine Learning](udacity_intro_to_machine_learning)
+- [Udacity - Intro to HTML and CSS](udacity_intro_to_html_and_css)
 
 General
 ---
