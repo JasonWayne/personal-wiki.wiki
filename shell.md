@@ -62,6 +62,7 @@ fi
 ```
 
 ### Tricks
+[rm all files except some](http://stackoverflow.com/questions/4325216/rm-all-files-except-some)
 
 ### Online Reference
 

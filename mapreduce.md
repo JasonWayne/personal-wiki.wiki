@@ -5,6 +5,7 @@
 4. <http://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html>官方的教程
 5. <https://docs.google.com/document/d/1v0zGBZ6EHap-Smsr3x3sGGpDW-54m82kDpPKC2M6uiY/edit>, Udacity的Intro to Hadoop and Mapreduce课程中提供了一个装好hadoop的虚拟机，非常适合入门使用。
 6. <http://www.slideshare.net/sh1mmer/upgrading-to-the-new-map-reduce-api>，新版本更新指南
+7. <https://www.youtube.com/watch?v=tILEXVC95HU>，用Mapreduce实现join。
 
 ## 几个要点
 - Hadoop Streaming使得我们可以用Python来编写MapReduce程序
