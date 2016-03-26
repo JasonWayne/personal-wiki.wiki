@@ -3,6 +3,8 @@
 
 文末的参考文献不错
 
+[Word2vec使用指导](http://blog.csdn.net/zhoubl668/article/details/24314769)
+
 [Word2Vec的数学原理](http://blog.csdn.net/itplus/article/details/37999613)
 配套的一个读文章的人：<https://www.youtube.com/watch?v=tqLYoKn4QhU>
 
@@ -13,4 +15,6 @@
 [深度学习word2vec笔记之应用篇](http://itindex.net/detail/50749-学习-word2vec-笔记)
 讲了Word2Vec在Ctr预估中的应用。
 
-[Word2vec使用指导](http://blog.csdn.net/zhoubl668/article/details/24314769)
+
+[REDDIT 2 VEC](http://www.reddit2vec.com)
+似乎是一个有趣的应用

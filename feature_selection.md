@@ -2,6 +2,9 @@
 
 <http://machinelearningmastery.com/discover-feature-engineering-how-to-engineer-features-and-how-to-get-good-at-it/>，还没看
 
+[An Introduction to Feature Selection](http://machinelearningmastery.com/an-introduction-to-feature-selection/)
+总结的很好
+
 ### Filter-Based Feature selection
 Pearson Correlation, mutual information, Chi Squared test
 
