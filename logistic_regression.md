@@ -22,6 +22,7 @@ Ridge Regression
 ### Applications
 
 ### Leftovers
+#### 对特征进行离散化的好处
 
 ### Quetions
 
