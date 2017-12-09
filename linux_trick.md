@@ -1,0 +1,1 @@
+Ctrl + R: reverse-i-search
