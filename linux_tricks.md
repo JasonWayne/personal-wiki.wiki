@@ -1,1 +1,1 @@
-Ctrl + R: reverse-i-search
+Ctrl + R: reverse-i(increment)-search. Press Ctrl + R again to scroll.
