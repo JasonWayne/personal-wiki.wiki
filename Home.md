@@ -3,7 +3,7 @@
 
 Linux
 ---
-- [Linux tricks](linux_trick)
+- [Linux tricks](linux_tricks)
 
 
 
