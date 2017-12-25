@@ -85,7 +85,7 @@ Deep Learning and Neural Network
 - [Neural Network](neural_network)
 - [Deep learning resources](deep_learning_resource)
 - [LSTM](lstm)
-
+- [CNN](cnn)
 
 Machine Learning Materials
 ---
