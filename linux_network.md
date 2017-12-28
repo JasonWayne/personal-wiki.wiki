@@ -79,4 +79,6 @@ nc localhost 2389
 ### iptables
 ```
 iptables -nvL
+
+iptables -I INPUT -p udp -s 100.64.0.0/10 --dport 123 -j ACCEPT
 ```
