@@ -60,3 +60,17 @@ traceroute to www.udacity.com (52.42.50.101), 30 hops max, 60 byte packets
 ```
 mtr www.udacity.com
 ```
+
+### netcat
+```
+# very basic example
+# server side
+nc -l 2389
+
+# client side
+nc localhost 2389
+
+```
+
+[8 Practical Linux Netcat NC Command Example](http://www.thegeekstuff.com/2012/04/nc-command-examples/?utm_source=feedburner)
+[Netcat – a couple of useful examples](https://www.g-loaded.eu/2006/11/06/netcat-a-couple-of-useful-examples/)
