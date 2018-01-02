@@ -6,6 +6,9 @@ Linux
 - [Linux tricks](linux_tricks)
 - [Linux Networking](linux_network)
 
+ML Tools
+---
+- [Jupyter notebook](jupyter_notebook)
 
 Algorithms
 ---
