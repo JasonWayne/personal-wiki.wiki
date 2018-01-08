@@ -23,3 +23,7 @@ git stash drop
 ```
 git rebase -i 6d38262456eedf0c1919da6df4303280fcb5463c^
 ```
+#### cancel a merge with unexpected conflicts
+```
+git merge --abort
+```
