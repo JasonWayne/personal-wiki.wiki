@@ -17,3 +17,9 @@ git reset HEAD
 可以
 git stash
 git stash drop
+
+#### 删除提交历史中的几条记录
+[参考](http://christoph.ruegg.name/blog/git-howto-revert-a-commit-already-pushed-to-a-remote-reposit.html)
+```
+git rebase -i 6d38262456eedf0c1919da6df4303280fcb5463c^
+```
