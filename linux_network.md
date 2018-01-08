@@ -5,6 +5,8 @@
 # netcat
 nc
 printf 'HEAD / HTTP/1.1\r\nHost: www.udacity.com\r\n\r\n' | nc www.udacity.com 80
+# test ssh connectivity
+printf '123' | nc host_ip 22
 ```
 
 ### ip
