@@ -10,10 +10,16 @@ ML Tools
 ---
 - [Jupyter notebook](jupyter_notebook)
 
+Text Editor
+---
+- [Sublime Text](sublime_text)
+
+
 Algorithms
 ---
 - [algorithm_stub](algo_stub)
 - [PCA](pca)
+
 
 Data Structure
 ---
