@@ -142,6 +142,7 @@ Java
 - [JUnit](junit)
 - [NIO](nio)
 - [Java snippets](java_snippets)
+- [Java 8](java8)
 
 R
 ---
