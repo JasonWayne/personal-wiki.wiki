@@ -16,6 +16,7 @@ Text Editor
 
 Trends
 --- 
+- [Trends Summary](trands_summary)
 - [AutoML](automl)
 
 
