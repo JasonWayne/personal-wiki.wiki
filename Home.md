@@ -14,6 +14,10 @@ Text Editor
 ---
 - [Sublime Text](sublime_text)
 
+Trends
+--- 
+- [AutoML](automl)
+
 
 Algorithms
 ---
