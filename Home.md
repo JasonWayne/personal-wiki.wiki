@@ -19,6 +19,9 @@ Trends
 - [Trends Summary](trands_summary)
 - [AutoML](automl)
 
+Web Development
+---
+- [Modern Web Frameworks](modern_web_frameworks)
 
 Algorithms
 ---
