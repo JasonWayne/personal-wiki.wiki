@@ -1,3 +1,3 @@
-### Support, Documentation
+## Support, Documentation
 
 [Swagger](https://swagger.io/)
