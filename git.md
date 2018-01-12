@@ -27,3 +27,8 @@ git rebase -i 6d38262456eedf0c1919da6df4303280fcb5463c^
 ```
 git merge --abort
 ```
+
+### revert a file 
+```
+git checkout -- path_of_file
+```
