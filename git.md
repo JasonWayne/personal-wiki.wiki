@@ -32,3 +32,11 @@ git merge --abort
 ```
 git checkout -- path_of_file
 ```
+
+### rename a branch
+[reference](https://stackoverflow.com/questions/6591213/how-do-i-rename-a-local-git-branch)
+```
+git branch -m <oldname> <newname>
+# if rename current branch
+git branch -m <newname>
+```
