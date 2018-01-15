@@ -30,3 +30,9 @@
 `Cmd + B`相当于`Cmd + 鼠标点击`
 
 `Ctrl(^) + Tab`文本编辑器中文件切换
+
+### 待确认
+Ctrl + Q ： View Doc
+Ctrl + P : Parameter Info
+Ctrl + B: Navigate Declaration
+
