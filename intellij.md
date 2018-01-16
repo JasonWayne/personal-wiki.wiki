@@ -34,5 +34,5 @@
 ### 待确认
 Ctrl + Q ： View Doc
 Ctrl + P : Parameter Info
-Ctrl + B: Navigate Declaration
+Ctrl + B: 进入方法，作用与Ctrl + 点击鼠标相同
 
