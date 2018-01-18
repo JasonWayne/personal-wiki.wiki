@@ -167,7 +167,7 @@ R
 
 Other Programming Languages
 ---
-- [awk]()
+- [awk](awk)
 - [Matlab / Octave](octave)
 - [正则表达式](regular_expression)
 
