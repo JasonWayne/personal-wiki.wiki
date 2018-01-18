@@ -3,7 +3,7 @@
 
 [CS224d](http://cs224d.stanford.edu/)
 
-[CS231n](cs231n.stanford.edu)
+[CS231n](http://cs231n.stanford.edu)
 
 
 [悉尼机器学习暑期学校MLSS 2015的PPT和视频](http://rp-www.cs.usyd.edu.au/~mlss/#courseContent)
