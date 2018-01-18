@@ -1,4 +1,4 @@
--- Great Courses
+## Great Courses
 [CS229 by Andrew Ng](http://cs229.stanford.edu)
 
 [CS224d]()
