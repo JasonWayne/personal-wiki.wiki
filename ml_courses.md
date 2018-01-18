@@ -1,9 +1,9 @@
 ## Great Courses
 [CS229 by Andrew Ng](http://cs229.stanford.edu)
 
-[CS224d]()
+[CS224d](http://cs224d.stanford.edu/)
 
-[CS231n]()
+[CS231n](cs231n.stanford.edu)
 
 
 [悉尼机器学习暑期学校MLSS 2015的PPT和视频](http://rp-www.cs.usyd.edu.au/~mlss/#courseContent)
