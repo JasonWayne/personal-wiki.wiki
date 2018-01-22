@@ -1,8 +1,12 @@
 ## Shell Self Reference manual
 
 ### Great Tutorial
-[$@, $?, $0等的意义](http://c.biancheng.net/cpp/view/2739.html)<br>
-[Test ( \[ \] ) command ](http://c.biancheng.net/cpp/view/2739.html)
+#### $@, $?, $0等的意义
+http://c.biancheng.net/cpp/view/2739.html<br>
+
+#### Test Command
+http://c.biancheng.net/cpp/view/2739.html<br>
+http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html<br>
 
 ### Base example
 
