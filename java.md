@@ -1,5 +1,10 @@
 <http://blog.csdn.net/luweifeng1983/article/details/3600876>，非常全面的java总结。
 
+### Points
+### Java 运行时异常、非运行时异常、Error
+http://blog.csdn.net/huhui_cs/article/details/38817791
+
+
 #### 
 ```java
 public class Employee {
