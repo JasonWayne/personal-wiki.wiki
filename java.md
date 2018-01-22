@@ -5,7 +5,9 @@
 http://blog.csdn.net/huhui_cs/article/details/38817791
 
 
-#### 
+### Cases
+
+#### 生成ID的简单方式
 ```java
 public class Employee {
     private static int nextId;
@@ -33,4 +35,11 @@ public class Employee {
 
     }
 }
+```
+输出
+```
+Employee #1
+Employee #2
+
+Process finished with exit code 0
 ```
