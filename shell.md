@@ -5,7 +5,7 @@
 http://c.biancheng.net/cpp/view/2739.html<br>
 
 #### Test Command
-http://c.biancheng.net/cpp/view/2739.html<br>
+https://www.computerhope.com/unix/test.htm<br>
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html<br>
 
 ### Base example
