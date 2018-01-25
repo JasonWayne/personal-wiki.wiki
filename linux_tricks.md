@@ -1,6 +1,8 @@
 ## Tips
 ### <<<, <<的含义
-参考https://askubuntu.com/questions/678915/whats-the-difference-between-and-in-bash和
+参考
+https://askubuntu.com/questions/678915/whats-the-difference-between-and-in-bash<br>
+https://unix.stackexchange.com/questions/80362/what-does-mean<br>
 <<<: "Here String"
 <<: "Here Document"
 ```shell
