@@ -11,6 +11,13 @@ $ wc << EOF
 > four five
 > EOF
  2  5 24
+
+# read first second <<< "hello world"
+# echo $first
+hello
+# echo $second
+world
+
 ```
 
 ## Tricks
