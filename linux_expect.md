@@ -12,3 +12,6 @@ send "$ROOTPASSWD\r"
 expect eof
 END
 ```
+
+## Reference
+https://gist.github.com/Fluidbyte/6294378
