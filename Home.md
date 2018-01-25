@@ -6,6 +6,7 @@ Linux
 - [Linux tricks](linux_tricks)
 - [Linux Networking](linux_network)
 - [Linux Text Process](linux_text_process)
+- [expect](linux_expect)
 
 ML Tools
 ---
