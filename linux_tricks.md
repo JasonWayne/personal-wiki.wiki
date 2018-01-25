@@ -1,6 +1,6 @@
 ## Tips
 ### <<<, <<的含义
-参考
+参考<br>
 https://askubuntu.com/questions/678915/whats-the-difference-between-and-in-bash<br>
 https://unix.stackexchange.com/questions/80362/what-does-mean<br>
 <<<: "Here String"
