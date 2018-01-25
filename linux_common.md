@@ -6,6 +6,7 @@
 # Basic Usage
 ls *.txt | xargs -n1 -I cp {} /tmp
 ```
+http://man.linuxde.net/xargs<br>
 ## Tips
 ### <<<, <<的含义
 参考<br>
