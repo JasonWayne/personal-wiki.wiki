@@ -1,3 +1,11 @@
+
+
+## Commands
+### xargs
+```
+# Basic Usage
+ls *.txt | xargs -n1 -I cp {} /tmp
+```
 ## Tips
 ### <<<, <<的含义
 参考<br>
