@@ -3,7 +3,7 @@
 
 Linux
 ---
-- [Linux tricks](linux_tricks)
+- [Linux common](linux_common)
 - [Linux Networking](linux_network)
 - [Linux Text Process](linux_text_process)
 - [expect](linux_expect)
