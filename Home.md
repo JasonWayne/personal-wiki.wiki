@@ -6,6 +6,7 @@ Linux
 - [Linux common](linux_common)
 - [Linux Networking](linux_network)
 - [Linux Text Process](linux_text_process)
+- [Linux Security](linux_security)
 - [expect](linux_expect)
 
 ML Tools
