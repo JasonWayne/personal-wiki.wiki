@@ -1,1 +1,1 @@
-http://os.51cto.com/art/201001/175824.htm
+[全面讲解Linux安全设定](http://os.51cto.com/art/201001/175824.htm)
