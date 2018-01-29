@@ -1,6 +1,8 @@
 # Shell Self Reference manual
 
 ## Great Tutorial
+### eval
+[Shell脚本eval、``和$()、[[和[、 $(( ))和(())、${}](http://blog.51cto.com/lingdandan/1789612)
 ### $@, $?, $0等的意义
 http://c.biancheng.net/cpp/view/2739.html<br>
 
