@@ -22,6 +22,11 @@ Trends
 - [Trends Summary](trands_summary)
 - [AutoML](automl)
 
+Data
+--- 
+- [Yaml](yaml)
+- [Protobuf](protobuf)
+
 Web Development
 ---
 - [Modern Web Frameworks](modern_web_frameworks)
