@@ -1,17 +1,33 @@
-## Shell Self Reference manual
+# Shell Self Reference manual
 
-### Great Tutorial
-#### $@, $?, $0等的意义
+## Great Tutorial
+### $@, $?, $0等的意义
 http://c.biancheng.net/cpp/view/2739.html<br>
 
-#### Test Command
+#### Difference between $* and $@
+$* 和 $@ 都表示传递给函数或脚本的所有参数，不被双引号(" ")包含时，都以"$1" "$2" … "$n" 的形式输出所有参数。
+
+但是当它们被双引号(" ")包含时，"$*" 会将所有的参数作为一个整体，以"$1 $2 … $n"的形式输出所有参数；"$@" 会将各个参数分开，以"$1" "$2" … "$n" 的形式输出所有参数。[原始链接](http://c.biancheng.net/cpp/view/2739.html)
+```shell
+./test.sh "a" "b" "c" "d"
+
+print each param from "$*"
+a b c d
+print each param from "$@"
+a
+b
+c
+d
+```
+
+### Test Command
 https://www.computerhope.com/unix/test.htm<br>
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html<br>
 
-### Base example
+## Base example
 
-### Advanced example
-#### 2>&1
+## Advanced example
+### 2>&1
 在[这里](http://www.tutorialspoint.com/junit/junit_environment_setup.htm)突然看到这样一行奇怪的语句：
 
 ```shell
@@ -26,7 +42,7 @@ File descriptor 2 is the standard error (stderr).
 Here is one way to remember this construct (although it is not entirely accurate): at first, 2>1 may look like a good way to redirect stderr to stdout. However, it will actually be interpreted as "redirect stderr to a file named 1". & indicates that what follows is a file descriptor and not a filename. So the construct becomes: 2>&1.
 
 
-#### 如何处理输入的参数
+### 如何处理输入的参数
 <http://www.shelldorado.com/goodcoding/cmdargs.html#flagnames>
 <http://stackoverflow.com/questions/192249/how-do-i-parse-command-line-arguments-in-bash>
 
@@ -67,15 +83,15 @@ fi
 
 ```
 
-### Tricks
+## Tricks
 [rm all files except some](http://stackoverflow.com/questions/4325216/rm-all-files-except-some)
 
-### Online Reference
+## Online Reference
 
-### Leftovers
+## Leftovers
 
-### Questions
+## Questions
 
-### TO-DOs
+## TO-DOs
 
-### References
+## References
