@@ -20,9 +20,19 @@ c
 d
 ```
 
+
 ### Test Command
 https://www.computerhope.com/unix/test.htm<br>
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html<br>
+
+
+#### if中 [[和]的区别
+简单的说`[[`有更多功能，不会意外interpret一些字符串，但兼容性更差（bash支持，sh不支持）。<br>
+如`<`在`[[`中解释为小于，在`[`中解释为输入流。
+https://stackoverflow.com/questions/669452/is-preferable-over-in-bash
+
+
+
 
 ## Base example
 
