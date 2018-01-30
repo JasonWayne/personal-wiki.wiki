@@ -8,6 +8,7 @@ Linux
 - [Linux Text Process](linux_text_process)
 - [Linux Security](linux_security)
 - [expect](linux_expect)
+- [Bach Commands](bash_commands)
 
 ML Tools
 ---
