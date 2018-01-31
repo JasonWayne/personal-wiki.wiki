@@ -1,4 +1,18 @@
 # Linux Text Process
+## cut
+see https://www.computerhope.com/unix/ucut.htm
+```
+data.txt:
+one	two	three	four	five
+alpha	beta	gamma	delta	epsilon
+
+cut -f 3 data.txt
+three
+gamma
+
+cut -d'\t' -f 1,3 data.txt
+cut -d'\t' -f 1-3 data.txt
+```
 ## Grep
 
 ## Awk
