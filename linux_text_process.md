@@ -1,6 +1,6 @@
 # Linux Text Process
 ## cut
-see https://www.computerhope.com/unix/ucut.htm
+see https://www.computerhope.com/unix/ucut.htm  and https://shapeshed.com/unix-cut/
 ```
 data.txt:
 one	two	three	four	five
