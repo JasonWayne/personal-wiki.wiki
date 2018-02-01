@@ -51,6 +51,7 @@ Tools - self reference manual
 - [tools_stub](tool_stub)
 - [mysql](mysql)
 - [Shell](shell)
+- [Windows software](windows_software)
 
 IPython Notebooks
 ---
