@@ -29,6 +29,12 @@ world
 
 ```
 
+## Frequently used
+### Find files and deleted
+```shell
+find . -type f -name '*.txt' | xargs rm
+```
+
 ## Tricks
 
 Ctrl + R: reverse-i(increment)-search. Press Ctrl + R again to scroll.
