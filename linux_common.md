@@ -35,6 +35,11 @@ world
 find . -type f -name '*.txt' | xargs rm
 ```
 
+### Execute sed in a directory recursively
+```
+find . -type f -not -path '*/.*' | xargs -I {} sed -i 's/org.springframework/qazwsx/g' {}
+```
+
 ## Tricks
 
 Ctrl + R: reverse-i(increment)-search. Press Ctrl + R again to scroll.
