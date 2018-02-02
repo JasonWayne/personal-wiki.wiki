@@ -29,6 +29,10 @@ world
 
 ```
 
+## FAQ
+/etc/profile和bashrc的关系
+http://bencane.com/2013/09/16/understanding-a-little-more-about-etcprofile-and-etcbashrc/
+
 ## Frequently used
 ### Find files and deleted
 ```shell
