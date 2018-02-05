@@ -37,6 +37,10 @@ Algorithms
 - [algorithm_stub](algo_stub)
 - [PCA](pca)
 
+Bigdata
+---
+- [zookeeper](zookeeper)
+
 
 Data Structure
 ---
