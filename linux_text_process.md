@@ -30,6 +30,7 @@ cut -d'\t' -f 1-3 data.txt
 
 ## 详细的官方教程， 详细的Reference  
 [https://www.gnu.org/software/sed/manual/sed.html](https://www.gnu.org/software/sed/manual/sed.html)
+[Regular Expressions in sed](https://www.gnu.org/software/sed/manual/html_node/Regular-Expressions.html)
 
 
 
