@@ -44,6 +44,7 @@ find . -type f -name '*.txt' | xargs rm
 
 ### Execute sed in a directory recursively
 ```
+# windows 慎用
 find . -type f -not -path '*/.*' | xargs -I {} sed -i 's/org.springframework/qazwsx/g' {}
 ```
 
