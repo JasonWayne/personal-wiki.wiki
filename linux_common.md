@@ -5,6 +5,10 @@
 ```
 # Basic Usage
 ls *.txt | xargs -n1 -I cp {} /tmp
+
+# remove files
+## see https://www.thegeekstuff.com/2013/12/xargs-examples/
+find . -name "*.c" -print0 | xargs -0 rm -rf
 ```
 http://man.linuxde.net/xargs<br>
 https://www.thegeekstuff.com/2013/12/xargs-examples/<br>
