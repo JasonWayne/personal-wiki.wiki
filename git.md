@@ -33,6 +33,11 @@ git merge --abort
 git checkout -- path_of_file
 ```
 
+###
+```
+# https://stackoverflow.com/questions/927358/how-to-undo-the-most-recent-commits-in-git
+```
+
 ### rename a branch
 [reference](https://stackoverflow.com/questions/6591213/how-do-i-rename-a-local-git-branch)
 ```
