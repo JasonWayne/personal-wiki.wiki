@@ -17,6 +17,17 @@ git reset HEAD
 可以
 git stash
 git stash drop
+#### revert last commit
+```
+# https://stackoverflow.com/questions/927358/how-to-undo-the-most-recent-commits-in-git
+# if local
+git log
+    commit 101: bad commit    # latest commit, this would be called 'HEAD'
+    commit 100: good commit   # second to last commit, this is the one we want
+
+git reset --soft HEAD^     # use --soft if you want to keep your changes
+git reset --hard HEAD^     # use --hard if you don't care about keeping the cha
+```
 
 #### 删除提交历史中的几条记录
 [参考](http://christoph.ruegg.name/blog/git-howto-revert-a-commit-already-pushed-to-a-remote-reposit.html)
@@ -33,10 +44,7 @@ git merge --abort
 git checkout -- path_of_file
 ```
 
-###
-```
-# https://stackoverflow.com/questions/927358/how-to-undo-the-most-recent-commits-in-git
-```
+
 
 ### rename a branch
 [reference](https://stackoverflow.com/questions/6591213/how-do-i-rename-a-local-git-branch)
