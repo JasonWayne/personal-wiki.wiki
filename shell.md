@@ -99,6 +99,20 @@ fi
 ## Tricks
 [rm all files except some](http://stackoverflow.com/questions/4325216/rm-all-files-except-some)
 
+## FAQ
+### `$()`, backsticks`\`` and `${}`
+`$()`和`\``用处相同，用于执行其中的命令
+`${}`用于参数替换，另，`$10`会有隐藏的坑。
+
+```
+# https://superuser.com/questions/935374/difference-between-and-in-shell-script
+$ cat myecho.sh
+echo $1 $2 $3 $4 $5 $6 $7 $8 $9 $10 $11 $12 $13 $14 $15
+$ ./myecho.sh Hey diddle diddle, The cat and the fiddle, The cow jumped over the moon.
+Hey diddle diddle, The cat and the fiddle, The Hey0 Hey1 Hey2 Hey3 Hey4 Hey5
+```
+
+
 ## Online Reference
 
 ## Leftovers
