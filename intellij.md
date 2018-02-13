@@ -25,6 +25,7 @@
 `Cmd + Shift + F`搜索任何
 `Cmd + Option + O` Go to symbol，非常牛逼，可以找到方法和变量
 `双击Shift`搜索类名，文件名，变量名
+`Ctrl + Shift + N` search file，能带全、部分路径搜索。有时`double shift`搜不出来，用这个可以。
 
 ### 自己积累的常用快捷键
 `Cmd + B`相当于`Cmd + 鼠标点击`
