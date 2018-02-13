@@ -100,7 +100,7 @@ fi
 [rm all files except some](http://stackoverflow.com/questions/4325216/rm-all-files-except-some)
 
 ## FAQ
-### `$()`, backsticks`\`` and `${}`
+### `$()`, backsticks` \` ` and `${}`
 `$()`和`\``用处相同，用于执行其中的命令
 `${}`用于参数替换，另，`$10`会有隐藏的坑。
 
