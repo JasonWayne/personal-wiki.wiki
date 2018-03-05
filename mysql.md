@@ -10,4 +10,9 @@
 http://blog.csdn.net/hustyangju/article/details/40116569  看的第一篇
 https://my.oschina.net/rotiwen/blog/177786  讲的更清楚明确  
 http://blog.csdn.net/JIESA/article/details/51317164  
+http://www.cnblogs.com/zhoujinyi/p/3437475.html  with code explain
 https://dev.mysql.com/doc/refman/5.7/en/innodb-transaction-isolation-levels.html  官方文档
+
+
+## Links
+[阿里数据库内核月报](http://mysql.taobao.org/monthly/)
