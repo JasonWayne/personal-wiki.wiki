@@ -9,4 +9,5 @@
 ### 数据库隔离机制
 http://blog.csdn.net/hustyangju/article/details/40116569  看的第一篇
 https://my.oschina.net/rotiwen/blog/177786  讲的更清楚明确  
+http://blog.csdn.net/JIESA/article/details/51317164  
 https://dev.mysql.com/doc/refman/5.7/en/innodb-transaction-isolation-levels.html  官方文档
