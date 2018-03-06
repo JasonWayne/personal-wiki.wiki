@@ -3,6 +3,9 @@
 ## Great Tutorial
 ### eval
 [Shell脚本eval、``和$()、[[和[、 $(( ))和(())、${}](http://blog.51cto.com/lingdandan/1789612)
+Also see this [stackoverflow link](https://stackoverflow.com/questions/31255699/double-parenthesis-with-and-without-dollar)
+
+
 ### $@, $?, $0等的意义
 http://c.biancheng.net/cpp/view/2739.html<br>
 
