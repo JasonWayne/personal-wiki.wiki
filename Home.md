@@ -44,6 +44,10 @@ Bigdata
 - [zookeeper](zookeeper)
 - [Spark](spark)
 
+Architecture
+---
+- [Bigdata Architecture](bigdata_architecture)
+
 Data Structure
 ---
 - [Heap](heap)
