@@ -1,6 +1,7 @@
 # Bigdata Architecture
 
 ## Lambda Architecture
+[](https://blog.csdn.net/lvsaixia/article/details/51778487)
 
 ## Kappa Architecture
 
