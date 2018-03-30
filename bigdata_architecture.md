@@ -1,7 +1,8 @@
 # Bigdata Architecture
+[Lambda和Kappa](https://blog.csdn.net/post_yuan/article/details/52241252)
 
 ## Lambda Architecture
-[](https://blog.csdn.net/lvsaixia/article/details/51778487)
+[数据系统架构——Lambda architecture(Lambda架构)](https://blog.csdn.net/lvsaixia/article/details/51778487)
 
 ## Kappa Architecture
 
