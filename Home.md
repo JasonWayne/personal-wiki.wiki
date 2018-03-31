@@ -16,6 +16,10 @@ ML Tools
 ---
 - [Jupyter notebook](jupyter_notebook)
 
+Hadoop Eco
+---
+- [Kerberos](kerberos)
+
 Text Editor
 ---
 - [Sublime Text](sublime_text)
