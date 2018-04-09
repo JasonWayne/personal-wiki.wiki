@@ -15,3 +15,7 @@ https://spark-summit.org/2016/events/handling-data-skew-adaptively-in-spark-usin
 https://databricks.com/blog/2014/07/01/shark-spark-sql-hive-on-spark-and-the-future-of-sql-on-spark.html  
 http://www.cnblogs.com/zwCHAN/p/4276240.html  
 https://www.zhihu.com/question/23182567  
+
+
+## Spark streaming
+[Long-running Spark Streaming Jobs on YARN Cluster](http://mkuthan.github.io/blog/2016/09/30/spark-streaming-on-yarn/)
