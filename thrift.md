@@ -1,1 +1,1 @@
-http://qifuguang.me/2015/09/11/Thrift入门教程/
+[Thrift入门教程 by qifuguang](https://www.jianshu.com/p/0f4113d6ec4b)Thrift入门教程/)
