@@ -34,6 +34,10 @@ Data
 - [Yaml](yaml)
 - [Protobuf](protobuf)
 
+RPC
+---
+- [Thrift](thrift)
+
 Web Development
 ---
 - [Modern Web Frameworks](modern_web_frameworks)
