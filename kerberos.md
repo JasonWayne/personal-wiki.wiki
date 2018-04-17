@@ -7,3 +7,5 @@
 https://www.cnblogs.com/qiuyuesu/p/6724405.html  
 https://blog.csdn.net/androidlushangderen/article/details/48128955  
 https://ieevee.com/tech/2016/06/11/kerberos-2.html  
+https://www.cnblogs.com/qiuyuesu/p/6724405.html  
+https://www.ibm.com/support/knowledgecenter/en/STXKQY_4.2.0/com.ibm.spectrum.scale.v4r2.adv.doc/bl1adv_delegatednamenodetoken.htm  
