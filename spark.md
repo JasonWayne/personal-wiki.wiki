@@ -10,6 +10,14 @@ https://spark-summit.org/2016/events/handling-data-skew-adaptively-in-spark-usin
 [Difference Between Yarn Cluster and Yarn client mode](https://stackoverflow.com/questions/20793694/what-is-yarn-client-mode-in-spark)  
 `Yarn Cluster`: Spark的Driver跑在Yarn的AM里，`Yarn Client`: Spark的Driver跑在本地机器上
 
+## Spark SQL
+[ spark基础之spark sql运行原理和架构](https://blog.csdn.net/zhanglh046/article/details/78360980)
+[ spark基础之Spark SQL和Hive的集成以及ThriftServer配置](https://blog.csdn.net/zhanglh046/article/details/78360954)
+https://blog.csdn.net/eric_sunah/article/details/49705307  
+https://www.jianshu.com/p/0aa4b1caac2e  
+https://zhuanlan.zhihu.com/p/29407368  
+
+
 
 ### Spark SQL的前世今生
 https://databricks.com/blog/2014/07/01/shark-spark-sql-hive-on-spark-and-the-future-of-sql-on-spark.html  
