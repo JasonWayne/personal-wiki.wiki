@@ -11,8 +11,8 @@ https://spark-summit.org/2016/events/handling-data-skew-adaptively-in-spark-usin
 `Yarn Cluster`: Spark的Driver跑在Yarn的AM里，`Yarn Client`: Spark的Driver跑在本地机器上
 
 ## Spark SQL
-[ spark基础之spark sql运行原理和架构](https://blog.csdn.net/zhanglh046/article/details/78360980)
-[ spark基础之Spark SQL和Hive的集成以及ThriftServer配置](https://blog.csdn.net/zhanglh046/article/details/78360954)
+[ spark基础之spark sql运行原理和架构](https://blog.csdn.net/zhanglh046/article/details/78360980)  
+[ spark基础之Spark SQL和Hive的集成以及ThriftServer配置](https://blog.csdn.net/zhanglh046/article/details/78360954)  
 https://blog.csdn.net/eric_sunah/article/details/49705307  
 https://www.jianshu.com/p/0aa4b1caac2e  
 https://zhuanlan.zhihu.com/p/29407368  
@@ -26,6 +26,6 @@ https://www.zhihu.com/question/23182567
 
 
 ## Spark streaming
-[运行第一个Streaming程旭](https://www.jianshu.com/p/59733597d448)
-[Long-running Spark Streaming Jobs on YARN Cluster](http://mkuthan.github.io/blog/2016/09/30/spark-streaming-on-yarn/)
+[运行第一个Streaming程序](https://www.jianshu.com/p/59733597d448)  
+[Long-running Spark Streaming Jobs on YARN Cluster](http://mkuthan.github.io/blog/2016/09/30/spark-streaming-on-yarn/)  
 [Spark编程指南-简体中文版-Streaming相应章节](https://aiyanbo.gitbooks.io/spark-programming-guide-zh-cn/content/spark-streaming/basic-concepts/monitoring-applications.html)
