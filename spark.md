@@ -29,3 +29,6 @@ https://www.zhihu.com/question/23182567
 [运行第一个Streaming程序](https://www.jianshu.com/p/59733597d448)  
 [Long-running Spark Streaming Jobs on YARN Cluster](http://mkuthan.github.io/blog/2016/09/30/spark-streaming-on-yarn/)  
 [Spark编程指南-简体中文版-Streaming相应章节](https://aiyanbo.gitbooks.io/spark-programming-guide-zh-cn/content/spark-streaming/basic-concepts/monitoring-applications.html)
+
+## Stash
+[Spark详解05架构Architecture](https://www.jianshu.com/p/dba22ddb2943)  
