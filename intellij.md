@@ -32,6 +32,10 @@
 
 `Ctrl(^) + Tab`文本编辑器中文件切换
 
+
+### 调试  
+[Evaluate Expression](https://www.jetbrains.com/help/idea/evaluating-expressions.html)  
+
 ### 待确认
 Ctrl + Q ： View Doc
 Ctrl + P : Parameter Info
