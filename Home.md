@@ -189,6 +189,7 @@ Java
 - [Java 8](java8)
 - [Maven](maven)
 - [JVM & 性能](jvm)
+- [Java concurrency](java_concurrency)
 
 R
 ---
