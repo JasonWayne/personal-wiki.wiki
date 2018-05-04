@@ -53,3 +53,6 @@ git branch -m <oldname> <newname>
 # if rename current branch
 git branch -m <newname>
 ```
+
+### etc
+[git ignore & exclude](http://www.cnblogs.com/pylemon/archive/2012/07/16/2593112.html)
