@@ -156,8 +156,8 @@ Platform
 ---
 - [Hadoop](hadoop)
 - [MapReduce](mapreduce)
-- [Hive]()
-- [HBase]()
+- [Hive](hive)
+- [HBase](hbase)
 - [Mongodb](mongodb)
 
 Data Structure and Algorithms
