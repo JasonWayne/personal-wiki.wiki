@@ -3,3 +3,4 @@
 
 ### Yarn NodeManager内存
 [Yarn 虚拟内存详解](https://blog.yoodb.com/sugarliny/article/detail/1307)
+https://toutiao.io/posts/296452/app_preview
