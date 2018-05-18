@@ -155,6 +155,7 @@ Math
 Platform
 ---
 - [Hadoop](hadoop)
+- [HDFS](hdfs)
 - [MapReduce](mapreduce)
 - [Hive](hive)
 - [HBase](hbase)
