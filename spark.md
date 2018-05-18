@@ -16,6 +16,7 @@ https://spark-summit.org/2016/events/handling-data-skew-adaptively-in-spark-usin
 https://blog.csdn.net/eric_sunah/article/details/49705307  
 https://www.jianshu.com/p/0aa4b1caac2e  
 https://zhuanlan.zhihu.com/p/29407368  
+[Spark SQL之External DataSource外部数据源（二）源码分析](http://www.itboth.com/d/IB7Fve/sql-external-datasource-external-spark-sql-spark)  
 
 
 
