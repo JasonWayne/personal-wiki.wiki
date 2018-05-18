@@ -1,0 +1,1 @@
+[HDFS小文件处理解决方案总结+facebook(HayStack) + 淘宝（TFS）](http://blog.51cto.com/dreamylights/1417062)
