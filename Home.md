@@ -154,6 +154,7 @@ Math
 
 Platform
 ---
+- [Bigdata](bigdata)
 - [Hadoop](hadoop)
 - [HDFS](hdfs)
 - [MapReduce](mapreduce)
