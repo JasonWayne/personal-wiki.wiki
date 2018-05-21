@@ -37,3 +37,6 @@ https://www.zhihu.com/question/23182567
 
 ## Stash
 [Spark详解05架构Architecture](https://www.jianshu.com/p/dba22ddb2943)  
+
+## 性能调优
+[Shuffle的性能调优](https://blog.csdn.net/anzhsoft/article/details/42837211)
