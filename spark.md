@@ -40,3 +40,7 @@ https://www.zhihu.com/question/23182567
 
 ## 性能调优
 [Shuffle的性能调优](https://blog.csdn.net/anzhsoft/article/details/42837211)
+
+### 数据倾斜
+[
+Spark性能优化之道——解决Spark数据倾斜（Data Skew）的N种姿势](http://www.jasongj.com/spark/skew/)
