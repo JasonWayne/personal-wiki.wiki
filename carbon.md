@@ -4,5 +4,6 @@ http://zqhxuyuan.github.io/2017/07/13/CarbonData-In-Action/
 [Carbon性能数据](https://www.iteblog.com/archives/1806.html)
 
 ## SQL解析
-[](https://www.zhihu.com/question/53617196)  
+[zhihu](https://www.zhihu.com/question/53617196)  
 [Spark Catalyst的实现分析](https://github.com/ColZer/DigAndBuried/blob/master/spark/spark-catalyst.md)
+[Spark SQL Catalyst源码分析之Physical Plan（4](http://www.aboutyun.com/thread-10625-1-1.html)
