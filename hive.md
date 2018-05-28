@@ -2,3 +2,4 @@
 [LanguageManual SortBy](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+SortBy)    
 [https://cwiki.apache.org/confluence/display/Hive/Skewed+Join+Optimization](https://cwiki.apache.org/confluence/display/Hive/Skewed+Join+Optimization)  
 [ListBucketing](https://cwiki.apache.org/confluence/display/Hive/ListBucketing)  
+[HIVE Skewed Table(八)](https://blog.csdn.net/mhtian2015/article/details/78931236)
