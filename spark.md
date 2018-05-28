@@ -44,4 +44,5 @@ https://www.zhihu.com/question/23182567
 ### 数据倾斜
 [
 Spark性能优化之道——解决Spark数据倾斜（Data Skew）的N种姿势](http://www.jasongj.com/spark/skew/)  
-[Skew Join Optimization - databricks](https://docs.databricks.com/spark/latest/spark-sql/skew-join.html)  
+[Skew Join Optimization - databricks](https://docs.databricks.com/spark/latest/spark-sql/skew-join.html) 
+[Optimize Spark with DISTRIBUTE BY & CLUSTER BY](https://blog.deepsense.ai/optimize-spark-with-distribute-by-and-cluster-by/) 
