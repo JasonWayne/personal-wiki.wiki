@@ -9,3 +9,4 @@ http://zqhxuyuan.github.io/2017/07/13/CarbonData-In-Action/
 [Spark SQL Catalyst源码分析之Physical Plan（4](http://www.aboutyun.com/thread-10625-1-1.html)  
 [初窥Spark SQL Catalyst](http://blueve.me/archives/1472)
 [SQL语法解析](https://blog.csdn.net/wikiwang/article/details/7304250)
+[](https://www.iteblog.com/archives/category/carbondata/)
