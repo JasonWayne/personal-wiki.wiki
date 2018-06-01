@@ -16,3 +16,6 @@ http://aperiodic.net/phil/scala/s-99/
 
 很好的网站，结合实例讲
 http://www.dotnetperls.com/map-scala
+
+
+[隐式转换 & Actor简介](https://blog.csdn.net/xummgg/article/details/50625343)
