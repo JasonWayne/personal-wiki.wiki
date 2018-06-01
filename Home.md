@@ -3,7 +3,8 @@
 
 [Kotlin](kotlin)
 [Netty](netty)
-[CarbonData](carbon)
+[CarbonData](carbon)  
+[Scala](scala)
 
 Linux
 ---
