@@ -26,3 +26,7 @@ from https://github.com/gongbp/scala-in-practice/blob/master/doc/12%20Scala%E4%B
 
 ### Resources
 [Scala初学者指南](https://windor.gitbooks.io/beginners-guide-to-scala/content/)
+
+
+### Blogs
+[Scala cool](https://scala.cool/)
