@@ -30,3 +30,4 @@ from https://github.com/gongbp/scala-in-practice/blob/master/doc/12%20Scala%E4%B
 
 ### Blogs
 [Scala cool](https://scala.cool/)
+[Scala函数式编程译者的博客](http://hongjiang.info/scala/)
